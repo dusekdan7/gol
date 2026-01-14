@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Game of Life</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="code.js"></script>
+  </head>
+  <body>
+    <h1>Hra života</h1>
+    <div id="gridContainer"></div>  
+
+    <div class="controls">
+      <button id="start">Start</button>
+      <button id="stop">Stop</button>
+      <button id="clear">Clear</button>
+      <button id="random">Random</button>
+    </div>
+
+    <div class="settings">
+      <hr>
+      <div class="slidecontainer">
+        <label for="speedRange">Rychlost hry: </label>
+        <input type="range" min="10" max="500" value="200" id="speedRange">
+      </div>
+    </div>
+    
+  </body>
+</html>
